@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#060708" />
+    <meta name="description" content="Rohit Sharma (B.Pharm, JBIT Dehradun) students ke liye resume ₹149, PPT ₹199 aur report formatting ₹299 me ready karta hai. Launch price pehle 20 students ke liye, order seedha WhatsApp par." />
+    <meta name="author" content="Rohit Sharma" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="hi_IN" />
+    <meta property="og:site_name" content="Student Service" />
+    <meta property="og:title" content="Student Service — Resume ₹149, PPT ₹199, Report ₹299" />
+    <meta property="og:description" content="Content tumhara, presentation humari. Placement-ready resume, PPT aur report formatting student price me — order WhatsApp par, 50% advance se kaam shuru." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Student Service — Resume ₹149, PPT ₹199, Report ₹299" />
+    <meta name="twitter:description" content="Students ke liye placement-ready resume, PPT aur report formatting. Launch price pehle 20 students ke liye." />
+    <link rel="icon" href="data:," />
+    <title>Student Service — Resume, PPT, Report Formatting</title>
+    <link rel="dns-prefetch" href="https://wa.me" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Hind:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #060708;
+        --bg-2: #0b0d0e;
+        --card: #101314;
+        --card-2: #15191b;
+        --ink: #f2f4f1;
+        --muted: #9aa59f;
+        --line: rgba(255, 255, 255, 0.09);
+        --line-strong: rgba(255, 255, 255, 0.18);
+        --volt: #c6f135;
+        --volt-ink: #131a02;
+        --green: #c6f135;
+        --wa: #c6f135;
+        --yellow: #c6f135;
+        --yellow-ink: #131a02;
+        --chip: #1a1f1c;
+        --paper: #f7f8f3;
+        --paper-ink: #14181a;
+        --paper-muted: #5b665f;
+        --paper-green: #0b7a43;
+        --mock-line: #ccd4c9;
+        --mock-soft: #eef1e8;
+        --shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+        --radius: 18px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; animation: none !important; }
+      }
+      body {
+        margin: 0;
+        font-family: "Hind", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      ::selection { background: var(--volt); color: var(--volt-ink); }
+      h1, h2, h3, .display { font-family: "Archivo", "Hind", sans-serif; line-height: 1.05; margin: 0; }
+      p { margin: 0; }
+      button, select, summary, input, textarea { font: inherit; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      a { color: var(--volt); }
+      :focus-visible { outline: 2px solid var(--volt); outline-offset: 3px; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+      section[id], div[id] { scroll-margin-top: 78px; }
+      .skip-link {
+        position: absolute; left: 16px; top: -60px; z-index: 60;
+        background: var(--volt); color: var(--volt-ink); font-weight: 700;
+        padding: 10px 18px; border-radius: 999px; text-decoration: none;
+        transition: top 0.15s ease;
+      }
+      .skip-link:focus { top: 12px; }
+
+      /* scroll reveal (JS adds .reveal; no-JS stays visible) */
+      .reveal { transform: translateY(14px); transition: transform 0.6s ease; }
+      .reveal.in { transform: none; }
+
+      /* ---------- top strip ---------- */
+      .topbar {
+        position: sticky; top: 0; z-index: 20;
+        background: rgba(6, 7, 8, 0.82);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; padding-bottom: 12px; }
+      .brand { font-family: "Archivo", sans-serif; font-weight: 800; font-size: 1.08rem; letter-spacing: -0.02em; }
+      .brand span { color: var(--volt); }
+      .top-links { display: flex; gap: 2px; align-items: center; }
+      .top-links a {
+        color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.94rem;
+        padding: 8px 11px; border-radius: 999px; min-height: 36px; display: inline-flex; align-items: center;
+        transition: color 0.15s ease, background 0.15s ease;
+      }
+      .top-links a:hover { color: var(--ink); background: var(--chip); }
+      .top-links a.cta { background: var(--volt); color: var(--volt-ink); padding: 8px 18px; font-weight: 700; margin-left: 8px; }
+      .top-links a.cta:hover { background: #fff; color: #000; }
+      @media (max-width: 560px) { .top-links a:not(.cta) { display: none; } }
+
+      /* ---------- hero ---------- */
+      .hero { position: relative; padding: 64px 0 56px; overflow: hidden; }
+      .hero::before {
+        content: ""; position: absolute; inset: 0; pointer-events: none;
+        background:
+          linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+        background-size: 56px 56px;
+        -webkit-mask-image: radial-gradient(ellipse 90% 80% at 50% 0%, #000 30%, transparent 75%);
+        mask-image: radial-gradient(ellipse 90% 80% at 50% 0%, #000 30%, transparent 75%);
+      }
+      .hero-grid { position: relative; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px; align-items: center; }
+      .launch-tag {
+        display: inline-flex; align-items: center; gap: 8px;
+        border: 1px solid rgba(198, 241, 53, 0.45); color: var(--volt);
+        font-weight: 700; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase;
+        padding: 6px 14px; border-radius: 999px;
+      }
+      .launch-tag::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--volt); }
+      .hero h1 { font-size: clamp(2.55rem, 6.2vw, 4.35rem); font-weight: 850; letter-spacing: -0.03em; margin: 22px 0 18px; }
+      .hero h1 .hl { color: var(--volt); }
+      .hero h1 .mark { color: var(--volt); }
+      .hero-sub { font-size: 1.13rem; color: var(--muted); max-width: 33rem; }
+      .price-row {
+        display: flex; flex-wrap: wrap; gap: 6px 26px; margin: 26px 0 28px;
+        padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      }
+      .price-chip { font-weight: 600; font-size: 0.98rem; color: var(--muted); }
+      .price-chip b { color: var(--ink); font-family: "Archivo", sans-serif; font-weight: 800; font-size: 1.12rem; margin-left: 4px; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        border: none; cursor: pointer; text-decoration: none;
+        font-weight: 700; font-size: 1.02rem; border-radius: 999px;
+        padding: 13px 26px; min-height: 52px;
+        transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-wa { background: var(--volt); color: var(--volt-ink); }
+      .btn-wa:hover { background: #fff; color: #000; }
+      .btn-ghost { background: transparent; color: var(--ink); border: 1px solid var(--line-strong); }
+      .btn-ghost:hover { border-color: var(--volt); color: var(--volt); }
+      .hero-note { margin-top: 18px; color: var(--muted); font-size: 0.96rem; }
+      .hero-note b { color: var(--ink); }
+      .motto {
+        margin-top: 26px; display: flex; align-items: center; gap: 10px;
+        font-family: "Archivo", sans-serif; font-weight: 700; font-size: 0.82rem;
+        letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted);
+      }
+      .motto svg { color: var(--volt); flex: none; }
+      .motto em { font-style: normal; color: var(--ink); }
+
+      /* hero mock stack */
+      .mock-stack { position: relative; min-height: 430px; }
+      .mock {
+        position: absolute; border-radius: 16px; box-shadow: var(--shadow); padding: 22px;
+      }
+      .mock-resume {
+        width: min(335px, 84%); left: 0; top: 8px; transform: rotate(-2deg); z-index: 2;
+        background: var(--paper); color: var(--paper-ink);
+      }
+      .mock-ppt {
+        width: min(305px, 80%); right: 0; top: 176px; transform: rotate(1.6deg); z-index: 3;
+        background: #0e1113; color: var(--ink); border: 1px solid var(--line-strong);
+      }
+      .mock-tag {
+        position: absolute; z-index: 4; right: 4%; top: 0;
+        background: var(--volt); color: var(--volt-ink); font-weight: 800;
+        font-family: "Archivo", sans-serif; letter-spacing: -0.01em;
+        padding: 10px 18px; border-radius: 999px; transform: rotate(3deg);
+        box-shadow: var(--shadow); font-size: 1.05rem;
+      }
+      .mock-name { font-family: "Archivo", sans-serif; font-weight: 800; font-size: 1.28rem; letter-spacing: -0.02em; }
+      .mock-role { color: var(--paper-green); font-weight: 700; font-size: 0.9rem; margin-bottom: 12px; }
+      .mock h4 { margin: 14px 0 6px; font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--paper-muted); font-family: "Hind", sans-serif; }
+      .bar { height: 8px; border-radius: 4px; background: var(--mock-line); margin: 7px 0; }
+      .bar.short { width: 55%; } .bar.mid { width: 78%; } .bar.full { width: 100%; }
+      .mock-ppt .bar { background: rgba(255, 255, 255, 0.22); }
+      .mock-ppt-title { font-family: "Archivo", sans-serif; font-weight: 800; font-size: 1.32rem; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 12px; }
+      .mock-ppt-title span { color: var(--volt); }
+      .skill-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+      .skill-row span { background: var(--mock-soft); color: var(--paper-ink); border-radius: 999px; padding: 2px 10px; font-size: 0.8rem; font-weight: 600; }
+      .mock-caption { position: absolute; left: 4px; bottom: -8px; color: var(--muted); font-size: 0.86rem; z-index: 1; }
+      @media (max-width: 860px) {
+        .hero { padding: 44px 0 44px; }
+        .hero-grid { grid-template-columns: 1fr; gap: 34px; }
+        .mock-stack { min-height: 405px; max-width: 480px; }
+      }
+
+      /* ---------- marquee strip ---------- */
+      .marquee {
+        border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+        overflow: hidden; padding: 13px 0; background: var(--bg-2);
+      }
+      .marquee-track {
+        display: flex; gap: 0; width: max-content; white-space: nowrap;
+        font-family: "Archivo", sans-serif; font-weight: 800; letter-spacing: 0.06em;
+        font-size: 0.95rem; text-transform: uppercase;
+        animation: marquee 26s linear infinite;
+      }
+      .marquee-track span { padding: 0 18px; color: var(--muted); }
+      .marquee-track b { color: var(--volt); font-weight: 800; }
+      .marquee-track i { font-style: normal; color: var(--volt); }
+      @keyframes marquee { to { transform: translateX(-50%); } }
+
+      /* ---------- sections ---------- */
+      section { padding: 64px 0; }
+      .sec-head { max-width: 42rem; margin-bottom: 34px; }
+      .sec-head h2 { font-size: clamp(1.85rem, 4.2vw, 2.65rem); font-weight: 850; letter-spacing: -0.025em; }
+      .sec-head p { color: var(--muted); margin-top: 12px; font-size: 1.06rem; }
+
+      /* services */
+      .services { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: svc; }
+      @media (max-width: 980px) { .services { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 540px) { .services { grid-template-columns: 1fr; } }
+      .svc {
+        position: relative; counter-increment: svc;
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 26px 24px; display: flex; flex-direction: column; gap: 11px;
+        transition: border-color 0.2s ease, transform 0.2s ease;
+      }
+      .svc:hover { border-color: rgba(198, 241, 53, 0.55); transform: translateY(-3px); }
+      .svc::before {
+        content: "0" counter(svc); position: absolute; top: 22px; right: 22px;
+        font-family: "Archivo", sans-serif; font-weight: 800; font-size: 0.85rem;
+        letter-spacing: 0.1em; color: var(--muted);
+      }
+      .svc.pop { background: var(--volt); color: var(--volt-ink); border-color: var(--volt); }
+      .svc.pop::before { color: rgba(19, 26, 2, 0.55); }
+      .svc .pop-tag {
+        position: absolute; top: -13px; left: 20px; background: #000; color: var(--volt);
+        font-size: 0.76rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+        padding: 4px 12px; border-radius: 999px;
+      }
+      .svc-icon {
+        width: 48px; height: 48px; border-radius: 14px; background: var(--chip);
+        display: grid; place-items: center; color: var(--volt);
+      }
+      .svc.pop .svc-icon { background: #000; color: var(--volt); }
+      .svc h3 { font-size: 1.28rem; font-weight: 800; letter-spacing: -0.02em; }
+      .svc .desc { color: var(--muted); font-size: 0.97rem; flex: 1; }
+      .svc.pop .desc { color: rgba(19, 26, 2, 0.72); }
+      .svc ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 0.94rem; }
+      .svc ul li { padding-left: 24px; position: relative; }
+      .svc ul li::before {
+        content: ""; position: absolute; left: 2px; top: 7px; width: 12px; height: 7px;
+        border-left: 2.5px solid var(--volt); border-bottom: 2.5px solid var(--volt);
+        transform: rotate(-48deg);
+      }
+      .svc.pop ul li::before { border-color: var(--volt-ink); }
+      .svc-price { display: flex; align-items: baseline; gap: 9px; margin-top: 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+      .svc.pop .svc-price { border-top-color: rgba(19, 26, 2, 0.2); }
+      .svc-price .amt { font-family: "Archivo", sans-serif; font-size: 2.15rem; font-weight: 850; letter-spacing: -0.03em; line-height: 1; }
+      .svc-price .per { color: var(--muted); font-size: 0.86rem; }
+      .svc.pop .svc-price .per { color: rgba(19, 26, 2, 0.65); }
+      .svc .order-btn {
+        margin-top: 8px; width: 100%; border: 1px solid rgba(198, 241, 53, 0.6); background: transparent;
+        color: var(--volt); font-weight: 700; border-radius: 999px; padding: 12px; cursor: pointer;
+        min-height: 50px; transition: background 0.15s ease, color 0.15s ease;
+      }
+      .svc .order-btn:hover { background: var(--volt); color: var(--volt-ink); }
+      .svc.pop .order-btn { background: #000; border-color: #000; color: var(--volt); }
+      .svc.pop .order-btn:hover { background: #1c2205; color: #fff; }
+      .launch-note { margin-top: 20px; color: var(--muted); font-size: 0.96rem; }
+      .launch-note b { color: var(--volt); }
+
+      /* before / after */
+      .ba-band { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .ba-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 48px; align-items: center; }
+      @media (max-width: 860px) { .ba-grid { grid-template-columns: 1fr; gap: 30px; } }
+      .ba-toggle { display: inline-flex; background: var(--card); border: 1px solid var(--line-strong); border-radius: 999px; padding: 4px; margin: 22px 0 18px; }
+      .ba-toggle button {
+        border: none; background: transparent; cursor: pointer; font-weight: 700;
+        padding: 9px 24px; border-radius: 999px; color: var(--muted); min-height: 44px;
+        transition: background 0.15s ease, color 0.15s ease;
+      }
+      .ba-toggle button[aria-pressed="true"] { background: var(--volt); color: var(--volt-ink); }
+      .ba-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 11px; font-size: 1rem; }
+      .ba-points li { padding-left: 28px; position: relative; }
+      .ba-points li::before {
+        content: ""; position: absolute; left: 3px; top: 8px; width: 13px; height: 8px;
+        border-left: 2.5px solid var(--volt); border-bottom: 2.5px solid var(--volt);
+        transform: rotate(-48deg);
+      }
+      .ba-doc {
+        background: var(--paper); color: var(--paper-ink); border-radius: 16px;
+        box-shadow: var(--shadow); padding: 30px 30px; min-height: 390px; position: relative;
+      }
+      .ba-doc .doc-label {
+        position: absolute; top: -13px; right: 18px; font-size: 0.78rem; font-weight: 700;
+        letter-spacing: 0.04em; padding: 4px 13px; border-radius: 999px; background: #2a2f2c; color: #fff;
+      }
+      .ba-doc.after .doc-label { background: var(--volt); color: var(--volt-ink); }
+      #ba-content > div { animation: ba-in 0.35s ease; }
+      @keyframes ba-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+      /* messy version */
+      .messy { font-family: "Comic Sans MS", "Chalkboard SE", cursive; }
+      .messy .m-name { font-size: 1.5rem; text-align: center; text-decoration: underline; }
+      .messy .m-center { text-align: center; font-size: 0.9rem; }
+      .messy p { font-size: 0.95rem; margin: 12px 0; }
+      .messy .m-red { color: #c0392b; font-weight: 700; }
+      .messy .m-blue { color: #2456c8; }
+      .messy ul { margin: 6px 0; padding-left: 20px; font-size: 0.95rem; }
+      /* clean version */
+      .clean .c-name { font-family: "Archivo", sans-serif; font-weight: 850; font-size: 1.6rem; letter-spacing: -0.02em; }
+      .clean .c-role { color: var(--paper-green); font-weight: 700; }
+      .clean .c-contact { color: var(--paper-muted); font-size: 0.9rem; padding-bottom: 12px; border-bottom: 2px solid var(--paper-green); margin-bottom: 6px; }
+      .clean h4 { margin: 16px 0 6px; font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--paper-muted); }
+      .clean p, .clean li { font-size: 0.97rem; }
+      .clean ul { margin: 4px 0; padding-left: 18px; }
+      .ba-caption { color: var(--muted); font-size: 0.88rem; margin-top: 16px; }
+
+      /* steps */
+      .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; counter-reset: step; border-top: 1px solid var(--line); }
+      @media (max-width: 980px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 540px) { .steps { grid-template-columns: 1fr; } }
+      .step { padding: 28px 24px 8px 0; }
+      @media (min-width: 981px) { .step + .step { padding-left: 24px; border-left: 1px solid var(--line); } }
+      .step .num {
+        font-family: "Archivo", sans-serif; font-weight: 850; font-size: 2.6rem; line-height: 1;
+        color: transparent; -webkit-text-stroke: 1.5px var(--volt);
+      }
+      .step h3 { font-size: 1.14rem; font-weight: 800; letter-spacing: -0.01em; margin: 14px 0 7px; }
+      .step p { color: var(--muted); font-size: 0.96rem; }
+
+      /* order */
+      .order-band {
+        background: var(--bg-2); border: 1px solid var(--line-strong);
+        border-radius: 28px; padding: 44px;
+      }
+      @media (max-width: 640px) { .order-band { padding: 28px 20px; border-radius: 22px; } }
+      .order-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+      @media (max-width: 860px) { .order-grid { grid-template-columns: 1fr; gap: 30px; } }
+      .order-band h2 { font-size: clamp(1.85rem, 4.2vw, 2.5rem); font-weight: 850; letter-spacing: -0.025em; }
+      .order-band .sub { color: var(--muted); margin-top: 12px; }
+      form { display: grid; gap: 16px; margin-top: 26px; }
+      label { display: grid; gap: 7px; font-weight: 600; font-size: 0.96rem; }
+      label .opt { font-weight: 400; color: var(--muted); font-size: 0.86rem; }
+      input, select, textarea {
+        width: 100%; border-radius: 14px; border: 1px solid var(--line-strong);
+        background: var(--card-2); color: var(--ink);
+        padding: 12px 15px; min-height: 52px; font-size: 1rem;
+        transition: border-color 0.15s ease;
+      }
+      input::placeholder, textarea::placeholder { color: #8b968f; }
+      textarea { min-height: 104px; resize: vertical; }
+      input:focus, select:focus, textarea:focus { outline: 2px solid var(--volt); outline-offset: 1px; border-color: transparent; }
+      .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 480px) { .field-row { grid-template-columns: 1fr; } }
+      .form-error { display: none; background: #c0392b; color: #fff; border-radius: 12px; padding: 11px 15px; font-weight: 600; }
+      .form-error.show { display: block; }
+
+      .preview-box {
+        background: var(--paper); color: var(--paper-ink); border-radius: 20px; padding: 24px;
+        display: flex; flex-direction: column; gap: 15px; align-self: start;
+        position: sticky; top: 88px; box-shadow: var(--shadow);
+      }
+      @media (max-width: 860px) { .preview-box { position: static; } }
+      .preview-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+      .preview-head h3 { font-size: 1.1rem; font-weight: 800; letter-spacing: -0.01em; }
+      .preview-price { background: var(--volt); color: var(--volt-ink); font-weight: 850; border-radius: 999px; padding: 4px 14px; font-family: "Archivo", sans-serif; }
+      .wa-bubble {
+        background: #dcf8c6; color: #12211a; border-radius: 4px 16px 16px 16px;
+        padding: 15px 17px; white-space: pre-wrap; word-break: break-word;
+        font-size: 0.97rem; line-height: 1.5; min-height: 150px;
+      }
+      .preview-actions { display: grid; gap: 10px; }
+      .preview-actions .btn { width: 100%; }
+      .preview-actions .btn-wa { background: #0b7a43; color: #fff; }
+      .preview-actions .btn-wa:hover { background: #095c33; color: #fff; }
+      .btn-copy { background: #e7ebe0; color: var(--paper-ink); }
+      .btn-copy:hover { background: #dbe1d0; }
+      .copy-status { font-size: 0.92rem; color: var(--paper-green); font-weight: 700; min-height: 1.4em; text-align: center; }
+
+      /* faq */
+      .faq { display: grid; max-width: 820px; border-top: 1px solid var(--line); }
+      details { border-bottom: 1px solid var(--line); padding: 2px 4px; }
+      summary {
+        cursor: pointer; font-weight: 700; font-size: 1.04rem; padding: 18px 0;
+        list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 14px;
+      }
+      summary::-webkit-details-marker { display: none; }
+      summary::after { content: "+"; font-family: "Archivo", sans-serif; font-size: 1.45rem; font-weight: 700; color: var(--volt); flex: none; }
+      details[open] summary::after { content: "–"; }
+      details p { color: var(--muted); padding: 0 0 18px; max-width: 44rem; }
+
+      footer { border-top: 1px solid var(--line); padding: 36px 0 48px; color: var(--muted); font-size: 0.95rem; }
+      .foot-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; }
+      footer .brand { color: var(--ink); }
+      footer b { color: var(--ink); }
+
+      /* hero trust points */
+      .trust-row { display: flex; flex-wrap: wrap; gap: 9px 20px; margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
+      .trust-row span { display: inline-flex; align-items: center; gap: 7px; font-size: 0.93rem; font-weight: 600; color: var(--muted); }
+      .trust-row svg { color: var(--volt); flex: none; }
+
+      /* about / main kaun hu */
+      .about-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 20px; align-items: stretch; }
+      @media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } }
+      .profile-card {
+        background: var(--card); border: 1px solid var(--line-strong); color: var(--ink);
+        border-radius: 24px; padding: 32px 30px;
+        display: flex; flex-direction: column; gap: 15px;
+      }
+      .avatar {
+        width: 70px; height: 70px; border-radius: 20px; background: var(--volt); color: var(--volt-ink);
+        display: grid; place-items: center; font-family: "Archivo", sans-serif;
+        font-weight: 850; font-size: 1.65rem; letter-spacing: -0.03em; transform: rotate(-3deg);
+      }
+      .profile-card h3 { font-size: 1.75rem; font-weight: 850; letter-spacing: -0.025em; }
+      .profile-role { color: var(--volt); font-weight: 700; margin-top: 4px; }
+      .profile-card p { color: var(--muted); }
+      .profile-meta { display: grid; gap: 8px; font-size: 0.96rem; margin-top: 4px; color: var(--ink); }
+      .profile-meta span { display: inline-flex; align-items: center; gap: 9px; }
+      .profile-meta svg { flex: none; color: var(--volt); }
+      .profile-card .btn { margin-top: auto; align-self: flex-start; }
+      .about-details { display: grid; gap: 14px; }
+      .about-block {
+        background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 22px 24px;
+      }
+      .about-block h3 { font-size: 1.1rem; font-weight: 800; letter-spacing: -0.01em; margin-bottom: 9px; display: flex; align-items: center; gap: 9px; }
+      .about-block h3 svg { color: var(--volt); flex: none; }
+      .about-block p, .about-block li { color: var(--muted); font-size: 0.98rem; }
+      .about-block p b, .about-block li b { color: var(--ink); }
+      .about-block ul { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 4px; }
+      .about-block .when { font-size: 0.88rem; font-weight: 700; color: var(--volt); }
+      .skill-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 4px; }
+      .skill-chips span {
+        background: var(--chip); border: 1px solid var(--line); border-radius: 999px; padding: 4px 13px;
+        font-size: 0.88rem; font-weight: 600; color: var(--ink);
+      }
+
+      /* mobile sticky order bar — floating pill */
+      .sticky-bar {
+        display: none; position: fixed; z-index: 30;
+        left: 14px; right: 14px;
+        bottom: calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      .sticky-bar .btn {
+        width: 100%; min-height: 56px; font-size: 1.05rem;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+      }
+      .sticky-bar { transition: transform 0.25s ease, opacity 0.25s ease; }
+      .sticky-bar.hide { transform: translateY(140%); opacity: 0; pointer-events: none; }
+      /* deadline quick chips + order checklist */
+      .chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: -6px; }
+      .chip-row button {
+        border: 1px solid var(--line-strong); background: transparent; color: var(--muted);
+        font-weight: 600; font-size: 0.9rem; padding: 7px 15px; border-radius: 999px;
+        cursor: pointer; min-height: 40px;
+        transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+      }
+      .chip-row button:hover { border-color: var(--volt); color: var(--volt); }
+      .chip-row button[aria-pressed="true"] { background: var(--volt); border-color: var(--volt); color: var(--volt-ink); }
+      .order-check { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.9rem; font-weight: 600; color: var(--paper-muted); }
+      .order-check span { display: inline-flex; align-items: center; gap: 6px; }
+      .order-check .dot {
+        width: 18px; height: 18px; border-radius: 50%; flex: none;
+        border: 2px solid var(--mock-line); display: grid; place-items: center;
+        font-size: 0.68rem; color: #fff;
+      }
+      .order-check .done { color: var(--paper-green); }
+      .order-check .done .dot { background: var(--paper-green); border-color: var(--paper-green); }
+      .order-trust { font-size: 0.88rem; color: var(--paper-muted); text-align: center; }
+      .order-trust b { color: var(--paper-ink); }
+      .sample-cta { margin-top: 22px; }
+      @media (max-width: 640px) {
+        .sticky-bar { display: block; }
+        body { padding-bottom: calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+      }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "#rohit",
+          "name": "Rohit Sharma",
+          "jobTitle": "B.Pharm Student",
+          "affiliation": { "@type": "CollegeOrUniversity", "name": "JBIT College of Pharmacy, Dehradun" },
+          "address": { "@type": "PostalAddress", "addressLocality": "Dehradun", "addressRegion": "Uttarakhand", "addressCountry": "IN" },
+          "telephone": "+91-97086-90781",
+          "knowsLanguage": ["hi", "en"]
+        },
+        {
+          "@type": "Service",
+          "name": "Student Service — Resume, PPT aur Report Formatting",
+          "provider": { "@id": "#rohit" },
+          "areaServed": "IN",
+          "description": "Students ke liye placement-ready resume, PPT design aur project report formatting. Order WhatsApp par, 50% advance se kaam shuru, ek revision included.",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Launch prices — pehle 20 students ke liye",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Resume" }, "price": "149", "priceCurrency": "INR" },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "PPT Design" }, "price": "199", "priceCurrency": "INR" },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Report Formatting" }, "price": "299", "priceCurrency": "INR" },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Placement Combo (Resume + LinkedIn + Cover Letter)" }, "price": "399", "priceCurrency": "INR" }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "Payment kaise karna hai?", "acceptedAnswer": { "@type": "Answer", "text": "Kaam shuru karne se pehle 50% advance, baaki 50% delivery ke time. Payment ka tareeka WhatsApp par confirm ho jayega." } },
+            { "@type": "Question", "name": "Kitne time me ready ho jayega?", "acceptedAnswer": { "@type": "Answer", "text": "Ye service aur deadline par depend karta hai. WhatsApp par pehle hi confirm kar denge ki us time par ho payega ya nahi." } },
+            { "@type": "Question", "name": "Mujhe kya bhejna hoga?", "acceptedAnswer": { "@type": "Answer", "text": "Resume ke liye apni details ya purana resume. PPT/report ke liye apna content ya file. Content tumhara hoga, hum use professional format me ready karenge." } },
+            { "@type": "Question", "name": "Kya tum mera assignment ya project likh doge?", "acceptedAnswer": { "@type": "Answer", "text": "Nahi. Tumhara apna likha content hum format, design aur presentation me professional banate hain." } },
+            { "@type": "Question", "name": "Pasand nahi aaya toh?", "acceptedAnswer": { "@type": "Answer", "text": "Ek revision included hai. Order se pehle sample maang lo, taaki style pehle se clear rahe." } },
+            { "@type": "Question", "name": "Ye price hamesha rahega?", "acceptedAnswer": { "@type": "Answer", "text": "Nahi, ye launch price sirf pehle 20 students ke liye hai. Jo order launch price par confirm ho gaya, uske liye wahi price rahega." } }
+          ]
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#order">Seedha order form par jao</a>
+    <header class="topbar">
+      <div class="wrap topbar-in">
+        <div class="brand">Student<span>Service</span></div>
+        <nav class="top-links" aria-label="Page sections">
+          <a href="#services">Services</a>
+          <a href="#sample">Sample</a>
+          <a href="#about">Main kaun hu</a>
+          <a href="#kaise">Kaise kaam karta hai</a>
+          <a href="#faq">FAQ</a>
+          <a class="cta" href="#order">Order karo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="launch-tag">Launch offer · pehle 20 students ke liye</span>
+            <h1>Resume, PPT, Report — <span class="mark">placement-ready</span>, student price me.</h1>
+            <p class="hero-sub">
+              Content tumhara, presentation humari zimmedari. Apna resume, PPT ya project report
+              bhejo — hum use clean, professional format me ready karke denge. Order seedha WhatsApp par.
+            </p>
+            <div class="price-row" aria-label="Launch prices">
+              <span class="price-chip">Resume <b>₹149</b></span>
+              <span class="price-chip">PPT <b>₹199</b></span>
+              <span class="price-chip">Report <b>₹299</b></span>
+              <span class="price-chip">Placement combo <b>₹399</b></span>
+            </div>
+            <div class="hero-ctas">
+              <a class="btn btn-wa" href="#order">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+                Order karo — 1 minute lagega
+              </a>
+              <a class="btn btn-ghost" href="#sample">Pehle sample dekho</a>
+            </div>
+            <p class="hero-note"><b>50% advance</b> se kaam shuru, baaki delivery par. Pehle sample dekh ke hi decide karo.</p>
+            <div class="trust-row" aria-label="Kaam karne wale ke baare me">
+              <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>B.Pharm student, JBIT Dehradun</span>
+              <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>MS Word, Excel, PowerPoint + AI tools</span>
+            </div>
+            <p class="motto"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>Built in silence. <em>Moving like thunder.</em></p>
+          </div>
+
+          <div class="mock-stack" aria-hidden="true">
+            <div class="mock-tag">₹149 se shuru</div>
+            <div class="mock mock-resume">
+              <div class="mock-name">Aarav Verma</div>
+              <div class="mock-role">B.Pharm · Final Year</div>
+              <div class="bar mid"></div>
+              <h4>Internship</h4>
+              <div class="bar full"></div>
+              <div class="bar mid"></div>
+              <h4>Skills</h4>
+              <div class="skill-row"><span>GMP basics</span><span>MS Excel</span><span>Documentation</span></div>
+            </div>
+            <div class="mock mock-ppt">
+              <div class="mock-ppt-title">Pharmacovigilance <span>basics</span></div>
+              <div class="bar full"></div>
+              <div class="bar mid"></div>
+              <div class="bar short"></div>
+            </div>
+            <p class="mock-caption">Sample layout — tumhara content, isi style me ready hoga.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Resume <b>₹149</b></span><i>✦</i><span>PPT Design <b>₹199</b></span><i>✦</i><span>Report Formatting <b>₹299</b></span><i>✦</i><span>Placement Combo <b>₹399</b></span><i>✦</i><span>Pehle 20 students ke liye <b>Launch price</b></span><i>✦</i><span>Resume <b>₹149</b></span><i>✦</i><span>PPT Design <b>₹199</b></span><i>✦</i><span>Report Formatting <b>₹299</b></span><i>✦</i><span>Placement Combo <b>₹399</b></span><i>✦</i><span>Pehle 20 students ke liye <b>Launch price</b></span><i>✦</i></div></div>
+
+      <!-- SERVICES -->
+      <section id="services" style="padding-top: 24px;">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Services aur seedha price</h2>
+            <p>Koi hidden charge nahi. Jo price yahan hai, wahi WhatsApp par confirm hoga — pehle 20 students ke liye launch rate.</p>
+          </div>
+          <div class="services">
+            <article class="svc">
+              <div class="svc-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h4"/></svg>
+              </div>
+              <h3>Resume</h3>
+              <p class="desc">Placement aur internship ke liye ek-page ka saaf, professional resume.</p>
+              <ul>
+                <li>Clean one-page format</li>
+                <li>Skills aur internship sahi jagah par</li>
+                <li>PDF + editable file</li>
+              </ul>
+              <div class="svc-price"><span class="amt">₹149</span><span class="per">launch price</span></div>
+              <button class="order-btn" type="button" data-service="Resume — ₹149">Resume order karo</button>
+            </article>
+
+            <article class="svc">
+              <div class="svc-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m7 12 3-3 2 2 4-4"/></svg>
+              </div>
+              <h3>PPT Design</h3>
+              <p class="desc">Seminar aur presentation slides jo boring na lagein, padhne me easy hon.</p>
+              <ul>
+                <li>Consistent theme aur layout</li>
+                <li>Headings, points, diagrams clear</li>
+                <li>College template ke hisaab se bhi</li>
+              </ul>
+              <div class="svc-price"><span class="amt">₹199</span><span class="per">launch price</span></div>
+              <button class="order-btn" type="button" data-service="PPT Design — ₹199">PPT order karo</button>
+            </article>
+
+            <article class="svc">
+              <div class="svc-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <h3>Report Formatting</h3>
+              <p class="desc">Project report ka index, page number, headings — sab college format me set.</p>
+              <ul>
+                <li>Index aur page numbers sahi</li>
+                <li>Headings, margins, spacing uniform</li>
+                <li>References ka format theek</li>
+              </ul>
+              <div class="svc-price"><span class="amt">₹299</span><span class="per">launch price</span></div>
+              <button class="order-btn" type="button" data-service="Report Formatting — ₹299">Report order karo</button>
+            </article>
+
+            <article class="svc pop">
+              <span class="pop-tag">Placement ke liye best</span>
+              <div class="svc-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.4 7.2 16.9l.9-5.4L4.2 7.7l5.4-.8z"/></svg>
+              </div>
+              <h3>Placement Combo</h3>
+              <p class="desc">Resume ke saath LinkedIn profile aur cover letter — poora placement pack.</p>
+              <ul>
+                <li>Professional resume</li>
+                <li>LinkedIn headline + about setup</li>
+                <li>Cover letter template ready</li>
+              </ul>
+              <div class="svc-price"><span class="amt">₹399</span><span class="per">launch price</span></div>
+              <button class="order-btn" type="button" data-service="Placement Combo (Resume + LinkedIn + Cover Letter) — ₹399">Combo order karo</button>
+            </article>
+          </div>
+          <p class="launch-note">Ye rates <b>pehle 20 students</b> ke liye hain. Uske baad price badhega — isliye abhi lock karna fayde ka hai.</p>
+        </div>
+      </section>
+
+      <!-- BEFORE / AFTER -->
+      <section id="sample" class="ba-band">
+        <div class="wrap ba-grid">
+          <div>
+            <div class="sec-head" style="margin-bottom: 0;">
+              <h2>Pehle aur baad ka farak khud dekho</h2>
+              <p>Zyada tar students ka content sahi hota hai, bas presentation kamzor hoti hai. Wahi content, sahi format me — bas yahi hum karte hain.</p>
+            </div>
+            <div class="ba-toggle" role="group" aria-label="Sample version chuno">
+              <button type="button" id="ba-before" aria-pressed="true">Pehle</button>
+              <button type="button" id="ba-after" aria-pressed="false">Baad me</button>
+            </div>
+            <ul class="ba-points">
+              <li>Ek page me poori profile, bina ghumaye</li>
+              <li>Recruiter ko 10 second me main points dikhein</li>
+              <li>Print aur PDF dono me saaf dikhe</li>
+            </ul>
+            <p class="sample-cta">
+              <a class="btn btn-ghost" href="https://wa.me/919708690781?text=Namaste!%20Order%20se%20pehle%20mujhe%20resume%2FPPT%20ka%20sample%20dekhna%20hai." target="_blank" rel="noopener">WhatsApp par sample maango</a>
+            </p>
+          </div>
+          <div>
+            <div class="ba-doc" id="ba-doc">
+              <span class="doc-label" id="ba-label">Pehle — aam student resume</span>
+              <div id="ba-content"></div>
+            </div>
+            <p class="ba-caption">Ye ek sample layout hai samjhane ke liye — kisi real client ka kaam nahi dikhaya gaya hai. Order se pehle WhatsApp par sample maang sakte ho.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT / MAIN KAUN HU -->
+      <section id="about">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Main kaun hu — aur bharosa kyun karo</h2>
+            <p>Ye service koi random page nahi hai. Kaam main khud karta hu, aur main khud ek B.Pharm student hu — isliye pharma report, documentation aur placement ki tension mujhe andar se pata hai.</p>
+          </div>
+          <div class="about-grid">
+            <div class="profile-card">
+              <div class="avatar" aria-hidden="true">RS</div>
+              <div>
+                <h3>Rohit Sharma</h3>
+                <p class="profile-role">B.Pharm Student · JBIT College of Pharmacy, Dehradun</p>
+              </div>
+              <p>Pharma ki padhai ke saath-saath documentation, report formatting aur presentation ka kaam mera roz ka hai. Tumhara resume ya report kisi bahar wale ke haath me nahi jayega — ek student hi dusre student ke liye ready karega, sahi format ke saath.</p>
+              <div class="profile-meta">
+                <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Dehradun, Uttarakhand</span>
+                <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>WhatsApp: +91 97086 90781</span>
+                <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>English · Hindi — dono me baat ho jayegi</span>
+              </div>
+              <a class="btn btn-wa" href="#order">Mere saath order karo</a>
+            </div>
+
+            <div class="about-details">
+              <div class="about-block">
+                <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/></svg>Padhai</h3>
+                <p><b>Bachelor of Pharmacy (B.Pharm), 2023–2027</b><br />JBIT College of Pharmacy, Dehradun, Uttarakhand</p>
+              </div>
+              <div class="about-block">
+                <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.4 7.2 16.9l.9-5.4L4.2 7.7l5.4-.8z"/></svg>Skills jo tumhare kaam aayengi</h3>
+                <div class="skill-chips">
+                  <span>MS Word</span>
+                  <span>MS Excel</span>
+                  <span>MS PowerPoint</span>
+                  <span>AI tools (ChatGPT)</span>
+                </div>
+                <p style="margin-top: 10px;">Matlab simple hai — pharma report ka format, documentation ki safai aur placement resume me kya dikhana hai, ye sab ek B.Pharm student hone ke naate mujhe samajh hai. Wahi samajh tumhare kaam me lagegi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="kaise">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Kaise kaam karta hai</h2>
+            <p>Poora process online hai. College aane-jaane ki tension nahi, sab WhatsApp par ho jayega.</p>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h3>Form bharo</h3>
+              <p>Neeche naam, service aur deadline bharo. Order message apne aap ready ho jayega.</p>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h3>WhatsApp par bhejo</h3>
+              <p>Ek tap me message WhatsApp par chala jayega. Apna content ya purani file wahi attach kar do.</p>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h3>50% advance, kaam shuru</h3>
+              <p>Price aur delivery time pehle confirm hoga. Aadha payment advance, phir kaam shuru.</p>
+            </div>
+            <div class="step">
+              <div class="num">4</div>
+              <h3>Delivery + ek revision</h3>
+              <p>Ready file WhatsApp par milegi. Kuch change chahiye toh ek revision included hai.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ORDER -->
+      <section id="order" style="padding-top: 8px;">
+        <div class="wrap">
+          <div class="order-band">
+            <div class="order-grid">
+              <div>
+                <h2>Order karo, 1 minute lagega</h2>
+                <p class="sub">Form bharo, right side me tumhara WhatsApp message live ready hota jayega. Phir ek tap me bhej do.</p>
+                <form id="order-form" novalidate>
+                  <div class="form-error" id="form-error" role="alert"></div>
+                  <label>
+                    Tumhara naam *
+                    <input type="text" id="f-name" name="name" placeholder="Jaise: Aarav Verma" autocomplete="name" required />
+                  </label>
+                  <div class="field-row">
+                    <label>
+                      Service *
+                      <select id="f-service" name="service" required>
+                        <option value="">Service chuno…</option>
+                        <option value="Resume — ₹149">Resume — ₹149</option>
+                        <option value="PPT Design — ₹199">PPT Design — ₹199</option>
+                        <option value="Report Formatting — ₹299">Report Formatting — ₹299</option>
+                        <option value="Placement Combo (Resume + LinkedIn + Cover Letter) — ₹399">Placement Combo — ₹399</option>
+                      </select>
+                    </label>
+                    <label>
+                      Deadline <span class="opt">(kab chahiye)</span>
+                      <input type="date" id="f-deadline" name="deadline" />
+                    </label>
+                  </div>
+                  <div class="chip-row" role="group" aria-label="Deadline jaldi chuno">
+                    <button type="button" data-days="1" aria-pressed="false">Kal chahiye</button>
+                    <button type="button" data-days="3" aria-pressed="false">2–3 din me</button>
+                    <button type="button" data-days="7" aria-pressed="false">1 hafte me</button>
+                    <button type="button" data-days="0" aria-pressed="false">Jaldi nahi hai</button>
+                  </div>
+                  <label>
+                    Course / College <span class="opt">(optional)</span>
+                    <input type="text" id="f-course" name="course" placeholder="Jaise: B.Pharm final year" />
+                  </label>
+                  <label>
+                    Details <span class="opt">(kuch khaas baat ho toh)</span>
+                    <textarea id="f-details" name="details" placeholder="Jaise: Mera purana resume hai, usi ko professional banana hai. Internship details bhi add karni hain."></textarea>
+                  </label>
+                </form>
+              </div>
+
+              <div class="preview-box">
+                <div class="preview-head">
+                  <h3>Tumhara order message</h3>
+                  <span class="preview-price" id="preview-price">₹—</span>
+                </div>
+                <div class="order-check" aria-label="Order ki progress">
+                  <span id="check-name"><span class="dot" aria-hidden="true"></span>Naam</span>
+                  <span id="check-service"><span class="dot" aria-hidden="true"></span>Service</span>
+                  <span id="check-send"><span class="dot" aria-hidden="true"></span>WhatsApp par bhejo</span>
+                </div>
+                <div class="wa-bubble" id="wa-preview" aria-live="polite"></div>
+                <div class="preview-actions">
+                  <button class="btn btn-wa" type="button" id="btn-whatsapp">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+                    WhatsApp par bhejo
+                  </button>
+                  <button class="btn btn-copy" type="button" id="btn-copy">Order message copy karo</button>
+                  <p class="copy-status" id="copy-status" aria-live="polite"></p>
+                  <p class="order-trust"><b>50% advance</b> se kaam shuru · <b>1 revision</b> included · price pehle WhatsApp par confirm</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" style="padding-top: 8px;">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Aksar poochhe jaane wale sawaal</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>Payment kaise karna hai?</summary>
+              <p>Kaam shuru karne se pehle 50% advance, baaki 50% delivery ke time. Payment ka tareeka WhatsApp par confirm ho jayega — bina confirm kiye koi paisa mat bhejna.</p>
+            </details>
+            <details>
+              <summary>Kitne time me ready ho jayega?</summary>
+              <p>Ye service aur tumhari deadline par depend karta hai. Form me deadline bhar do — WhatsApp par pehle hi confirm kar denge ki us time par ho payega ya nahi. Jo time confirm hoga, wahi final hoga.</p>
+            </details>
+            <details>
+              <summary>Mujhe kya bhejna hoga?</summary>
+              <p>Resume ke liye apni details (education, internship, skills) ya purana resume. PPT/report ke liye apna content ya file. Content tumhara hoga — hum use professional format aur design me ready karenge.</p>
+            </details>
+            <details>
+              <summary>Kya tum mera assignment ya project likh doge?</summary>
+              <p>Nahi. Hum dusro ka assignment ya project likh ke nahi dete. Tumhara apna likha content hum format, design aur presentation me professional banate hain — taaki kaam tumhara rahe, bas dikhe solid.</p>
+            </details>
+            <details>
+              <summary>Pasand nahi aaya toh?</summary>
+              <p>Ek revision included hai — font, layout ya chhote changes karwa sakte ho. Order se pehle sample maang lo, taaki style pehle se clear rahe.</p>
+            </details>
+            <details>
+              <summary>Ye price hamesha rahega?</summary>
+              <p>Nahi, ye launch price sirf pehle 20 students ke liye hai. Uske baad rates badhenge. Jo order launch price par confirm ho gaya, uske liye wahi price rahega.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap foot-grid">
+        <div>
+          <div class="brand">Student<span style="color: var(--green);">Service</span></div>
+          <p style="margin-top: 6px;">Resume · PPT · Report formatting — students ke liye, student price me.<br />By <b>Rohit Sharma</b>, B.Pharm student, JBIT College of Pharmacy, Dehradun.</p>
+        </div>
+        <p>Content tumhara, presentation humari.<br />WhatsApp: <a href="https://wa.me/919708690781?text=Namaste!%20Mujhe%20student%20service%20ke%20baare%20me%20jaanna%20hai." target="_blank" rel="noopener">+91 97086 90781</a> · order aur delivery dono WhatsApp par.</p>
+      </div>
+    </footer>
+
+    <div class="sticky-bar">
+      <a class="btn btn-wa" href="#order">Order karo — ₹149 se shuru</a>
+    </div>
+
+    <script>
+      /* ============================================================
+         Order isi WhatsApp number par aayega (Rohit ka number,
+         India country code 91 ke saath). Number badalna ho toh
+         sirf ye ek line aur footer wala link badalna hai.
+         ============================================================ */
+      var WHATSAPP_NUMBER = "919708690781";
+
+      var PRICES = {
+        "Resume — ₹149": "₹149",
+        "PPT Design — ₹199": "₹199",
+        "Report Formatting — ₹299": "₹299",
+        "Placement Combo (Resume + LinkedIn + Cover Letter) — ₹399": "₹399"
+      };
+
+      var fName = document.getElementById("f-name");
+      var fService = document.getElementById("f-service");
+      var fDeadline = document.getElementById("f-deadline");
+      var fCourse = document.getElementById("f-course");
+      var fDetails = document.getElementById("f-details");
+      var preview = document.getElementById("wa-preview");
+      var previewPrice = document.getElementById("preview-price");
+      var formError = document.getElementById("form-error");
+      var copyStatus = document.getElementById("copy-status");
+
+      // Deadline aaj se pehle ki na ho
+      var today = new Date();
+      var iso = today.getFullYear() + "-" +
+        String(today.getMonth() + 1).padStart(2, "0") + "-" +
+        String(today.getDate()).padStart(2, "0");
+      fDeadline.min = iso;
+
+      function formatDeadline(value) {
+        if (!value) return "WhatsApp par confirm karenge";
+        var parts = value.split("-");
+        var d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+        return d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+      }
+
+      function buildMessage() {
+        var name = fName.value.trim() || "(tumhara naam)";
+        var service = fService.value || "(service chuno)";
+        var lines = [
+          "Namaste! Mujhe student service order karni hai.",
+          "",
+          "Naam: " + name,
+          "Service: " + service,
+          "Deadline: " + formatDeadline(fDeadline.value)
+        ];
+        if (fCourse.value.trim()) lines.push("Course/College: " + fCourse.value.trim());
+        if (fDetails.value.trim()) lines.push("Details: " + fDetails.value.trim());
+        lines.push("", "Please price aur delivery time confirm kar do. 50% advance ke liye ready hu.");
+        return lines.join("\n");
+      }
+
+      var checkName = document.getElementById("check-name");
+      var checkService = document.getElementById("check-service");
+      var checkSend = document.getElementById("check-send");
+      function setCheck(el, done) {
+        el.classList.toggle("done", done);
+        el.querySelector(".dot").textContent = done ? "✓" : "";
+      }
+      function updatePreview() {
+        preview.textContent = buildMessage();
+        previewPrice.textContent = PRICES[fService.value] || "₹—";
+        var hasName = !!fName.value.trim();
+        var hasService = !!fService.value;
+        setCheck(checkName, hasName);
+        setCheck(checkService, hasService);
+        setCheck(checkSend, hasName && hasService);
+        if (hasName && hasService) formError.classList.remove("show");
+      }
+
+      // Deadline quick chips — date type karne ki jhanjhat khatam
+      var chipBtns = document.querySelectorAll(".chip-row button");
+      chipBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var days = Number(btn.getAttribute("data-days"));
+          if (days > 0) {
+            var d = new Date();
+            d.setDate(d.getDate() + days);
+            fDeadline.value = d.getFullYear() + "-" +
+              String(d.getMonth() + 1).padStart(2, "0") + "-" +
+              String(d.getDate()).padStart(2, "0");
+          } else {
+            fDeadline.value = "";
+          }
+          chipBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+          updatePreview();
+        });
+      });
+      fDeadline.addEventListener("change", function () {
+        chipBtns.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+      });
+
+      [fName, fService, fDeadline, fCourse, fDetails].forEach(function (el) {
+        el.addEventListener("input", updatePreview);
+        el.addEventListener("change", updatePreview);
+      });
+      updatePreview();
+
+      function validate() {
+        var missing = [];
+        if (!fName.value.trim()) missing.push("naam");
+        if (!fService.value) missing.push("service");
+        if (missing.length) {
+          formError.textContent = "Pehle " + missing.join(" aur ") + " bhar do, phir order bhejo.";
+          formError.classList.add("show");
+          (missing[0] === "naam" ? fName : fService).focus();
+          return false;
+        }
+        formError.classList.remove("show");
+        return true;
+      }
+
+      document.getElementById("btn-whatsapp").addEventListener("click", function () {
+        if (!validate()) return;
+        var url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(buildMessage());
+        window.open(url, "_blank");
+      });
+
+      document.getElementById("btn-copy").addEventListener("click", function () {
+        if (!validate()) return;
+        var text = buildMessage();
+        function done() {
+          copyStatus.textContent = "Copy ho gaya! WhatsApp me paste karke bhej do.";
+          setTimeout(function () { copyStatus.textContent = ""; }, 5000);
+        }
+        function fallback() {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); done(); }
+          catch (e) { copyStatus.textContent = "Copy nahi hua — message ko select karke manually copy karo."; }
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, fallback);
+        } else {
+          fallback();
+        }
+      });
+
+      // Service card se seedha order form, service pre-selected
+      document.querySelectorAll("[data-service]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          fService.value = btn.getAttribute("data-service");
+          updatePreview();
+          document.getElementById("order").scrollIntoView({ behavior: "smooth" });
+          setTimeout(function () { fName.focus({ preventScroll: true }); }, 600);
+        });
+      });
+
+      // Before / after sample toggle
+      var BEFORE_HTML =
+        '<div class="messy">' +
+        '<div class="m-name">RESUME</div>' +
+        '<p class="m-center">Name - Aarav Verma<br>aarav123@gmail.com , 98765xxxxx</p>' +
+        '<p><span class="m-red">Objective:</span> To get a good job in a reputed company where I can use my skills and grow with the company and learn new things and do hard work.</p>' +
+        '<p><span class="m-blue">Education:</span> B.Pharm from XYZ College, 12th from ABC School, 10th from ABC School</p>' +
+        '<p><span class="m-red">Skills:</span> Computer, MS Word, good communication, hardworking, quick learner, team player</p>' +
+        '<p><span class="m-blue">Hobbies:</span> Cricket, music, travelling</p>' +
+        '<p>Declaration: I hereby declare that all the above information is true to the best of my knowledge.</p>' +
+        '</div>';
+      var AFTER_HTML =
+        '<div class="clean">' +
+        '<div class="c-name">Aarav Verma</div>' +
+        '<div class="c-role">B.Pharm · Final Year — Pharma Manufacturing Intern</div>' +
+        '<div class="c-contact">aarav.verma@gmail.com · Dehradun · LinkedIn</div>' +
+        '<h4>Internship</h4>' +
+        '<p><b>Production Intern, Pharma Plant</b> — GMP documentation, batch record checking aur line clearance process me assist kiya.</p>' +
+        '<h4>Education</h4>' +
+        '<p>B.Pharm, XYZ College (2022–2026) · 12th PCB, ABC School</p>' +
+        '<h4>Skills</h4>' +
+        '<ul><li>GMP basics · Documentation · MS Excel</li><li>Pharmacovigilance fundamentals</li></ul>' +
+        '</div>';
+
+      var baDoc = document.getElementById("ba-doc");
+      var baContent = document.getElementById("ba-content");
+      var baLabel = document.getElementById("ba-label");
+      var btnBefore = document.getElementById("ba-before");
+      var btnAfter = document.getElementById("ba-after");
+
+      function showBA(after) {
+        baContent.innerHTML = after ? AFTER_HTML : BEFORE_HTML;
+        baDoc.classList.toggle("after", after);
+        baLabel.textContent = after ? "Baad me — professional format" : "Pehle — aam student resume";
+        btnBefore.setAttribute("aria-pressed", String(!after));
+        btnAfter.setAttribute("aria-pressed", String(after));
+      }
+      var baTouched = false;
+      btnBefore.addEventListener("click", function () { baTouched = true; showBA(false); });
+      btnAfter.addEventListener("click", function () { baTouched = true; showBA(true); });
+      showBA(false);
+      // Sample dikhte hi ek baar "Baad me" wala version khud dikha do —
+      // farak bina click kiye samajh aaye. User ne khud chuna ho toh nahi.
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        var baIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              baIO.disconnect();
+              setTimeout(function () { if (!baTouched) showBA(true); }, 1100);
+            }
+          });
+        }, { threshold: 0.45 });
+        baIO.observe(baDoc);
+      }
+
+      // Mobile sticky bar order form / footer ke upar na aaye
+      var stickyBar = document.querySelector(".sticky-bar");
+      if (stickyBar && "IntersectionObserver" in window) {
+        var hideIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            stickyBar.classList.toggle("hide", e.isIntersecting);
+          });
+        }, { threshold: 0.08 });
+        hideIO.observe(document.getElementById("order"));
+      }
+    </script>
+    <script>
+      // Subtle scroll reveal — skipped entirely for reduced-motion users.
+      (function () {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        if (!("IntersectionObserver" in window)) return;
+        var targets = document.querySelectorAll(".sec-head, .svc, .step, .about-block, .profile-card, .ba-doc, .order-band");
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.12 });
+        targets.forEach(function (el, i) {
+          el.classList.add("reveal");
+          el.style.transitionDelay = (i % 4) * 60 + "ms";
+          io.observe(el);
+        });
+      })();
+    </script>
+  </body>
+</html>
